@@ -1,0 +1,1 @@
+"""GOStream Client package."""
